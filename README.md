@@ -25,9 +25,11 @@ Atualmente, estou direcionando meus estudos para **Análise de Dados e Cloud Com
 - Amazon Web Services (AWS)
 - Amazon EC2
 - Amazon VPC
-- Security Groups
-- IAM
 - Amazon S3
+- Amazon RDS
+- AWS IAM
+- Security Groups
+- MySQL
 
 **🛠️ Outras ferramentas**
 - Git e GitHub
