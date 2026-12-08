@@ -1,14 +1,16 @@
 # 🚀 Olá! Eu sou a Soraia Costa 👋
 
-🎓 Sou estudante de **Engenharia da Computação na UNIVESP** e do curso **Técnico em Desenvolvimento de Sistemas pela FAT**, em transição de carreira para a área de Tecnologia.
+🎓 Sou estudante de **Engenharia da Computação na UNIVESP** e do curso **Técnico em Desenvolvimento de Sistemas pela FAT**.
 
-Atualmente, estou direcionando meus estudos para **Análise de Dados e Cloud Computing**, desenvolvendo conhecimentos por meio de cursos, exercícios e projetos práticos.
+Atualmente, estou em transição de carreira para a área de **Análise de Dados**, desenvolvendo conhecimentos em Python, SQL, Excel e bibliotecas de análise e visualização de dados. Também estou ampliando meus conhecimentos em **Cloud Computing por meio da formação AWS re/Start, da Escola da Nuvem**.
+
+Acredito no aprendizado contínuo e busco transformar conhecimentos teóricos em experiências práticas por meio de exercícios e projetos.
 
 ## 🎓 Formação e estudos
 
 - 💻 Engenharia da Computação – UNIVESP (em andamento)
 - 🖥️ Técnico em Desenvolvimento de Sistemas – FAT (em andamento)
-- ☁️ Formação em Cloud Computing – AWS re/Start | Escola da Nuvem (em andamento)
+- ☁️ AWS re/Start – Escola da Nuvem (em andamento)
 - 📊 Análise de Dados – Programaria (em andamento)
 
 ## 💜 Conhecimentos e ferramentas
@@ -45,9 +47,9 @@ Aqui compartilho meus estudos, exercícios e projetos desenvolvidos durante minh
 
 ## 🎯 Objetivo profissional
 
-Busco uma oportunidade de estágio na área de Tecnologia, com interesse em **Análise de Dados e Cloud Computing**.
+Busco uma oportunidade de **estágio em Análise de Dados**, na qual possa aplicar meus conhecimentos, desenvolver habilidades técnicas e contribuir com atividades de organização, tratamento e análise de dados.
 
-Meu objetivo é continuar aprendendo, desenvolver habilidades técnicas e transformar conhecimentos em soluções práticas.
+Tenho interesse também em Cloud Computing e sigo ampliando meus conhecimentos nessa área.
 
 ## 🌐 Vamos nos conectar?
 
